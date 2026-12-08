@@ -22,5 +22,10 @@ dependencies = [
 [project.scripts]
 studio-pencil2d-mcp = "studio_pencil2d_mcp.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/rasty49/studio-pencil2d-mcp"
+Repository = "https://github.com/rasty49/studio-pencil2d-mcp"
+Issues = "https://github.com/rasty49/studio-pencil2d-mcp/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]

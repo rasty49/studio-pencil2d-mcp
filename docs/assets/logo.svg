@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="36" y1="78" x2="54" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark slate badge -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bgGrad)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Warm gold film-frame border -->
+  <rect x="16" y="16" width="96" height="96" rx="16" stroke="url(#goldGrad)" stroke-width="3.5" stroke-opacity="0.9"/>
+
+  <!-- Film sprocket accents (left & right top/bottom corners inside frame) -->
+  <rect x="23" y="25" width="7" height="5" rx="1.5" fill="#F59E0B" fill-opacity="0.75"/>
+  <rect x="23" y="98" width="7" height="5" rx="1.5" fill="#F59E0B" fill-opacity="0.75"/>
+  <rect x="98" y="25" width="7" height="5" rx="1.5" fill="#F59E0B" fill-opacity="0.75"/>
+  <rect x="98" y="98" width="7" height="5" rx="1.5" fill="#F59E0B" fill-opacity="0.75"/>
+
+  <!-- Stylized diagonal pencil body + amber ink nib -->
+  <g transform="rotate(-45 64 64)">
+    <!-- Eraser & ferrule -->
+    <rect x="82" y="54" width="12" height="20" rx="4" fill="#F43F5E"/>
+    <rect x="76" y="54" width="8" height="20" fill="#CBD5E1"/>
+    <!-- Pencil barrel -->
+    <rect x="44" y="54" width="32" height="20" fill="#F59E0B"/>
+    <rect x="44" y="54" width="32" height="6.5" fill="#FBBF24"/>
+    <rect x="44" y="67.5" width="32" height="6.5" fill="#D97706"/>
+    <!-- Wood cone -->
+    <polygon points="44,54 44,74 26,64" fill="url(#woodGrad)"/>
+    <!-- Nib tip -->
+    <polygon points="32,60.7 32,67.3 24,64" fill="#FEF3C7"/>
+  </g>
+
+  <!-- 4-point keyframe sparkle -->
+  <path d="M90 28 L92.6 35.4 L100 38 L92.6 40.6 L90 48 L87.4 40.6 L80 38 L87.4 35.4 Z" fill="#FDE68A"/>
+</svg>
