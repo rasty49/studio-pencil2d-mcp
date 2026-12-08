@@ -12,7 +12,7 @@ from .styles import list_styles
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="studio-pencil2d-mcp", description="Skia-powered Pencil2D MCP server & style toolkit")
+    parser = argparse.ArgumentParser(prog="studio-pencil2d-mcp", description="MCP server and command-line tools for Pencil2D projects")
     sub = parser.add_subparsers(dest="cmd")
 
     sub.add_parser("serve", help="Start JSON-RPC 2.0 MCP stdio server")

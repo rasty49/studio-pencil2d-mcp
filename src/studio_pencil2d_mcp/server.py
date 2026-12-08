@@ -86,7 +86,7 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "set_camera",
-        "description": "Add/update a Camera Layer keyframe (dx, dy, scale, rotation). Applied during export!",
+        "description": "Add/update a Camera Layer keyframe (dx, dy, scale, rotation). Interpolated between keys on export.",
         "inputSchema": {
             "type": "object",
             "properties": {

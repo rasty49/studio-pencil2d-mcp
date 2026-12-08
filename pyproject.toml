@@ -5,14 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "studio-pencil2d-mcp"
 version = "0.1.0"
-description = "High-speed Skia-powered Model Context Protocol (MCP) server for stylized 2D animation in Pencil2D with pluggable daily style packs."
+description = "MCP server that lets AI assistants create, render and export Pencil2D (.pclx) animation projects."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "studio-pencil2d-mcp contributors"}
+    {name = "rasty49"}
 ]
-keywords = ["mcp", "pencil2d", "animation", "anime", "ghibli", "skia", "2d"]
+keywords = ["mcp", "model-context-protocol", "pencil2d", "animation", "2d-animation", "skia"]
 dependencies = [
     "skia-python>=130.0",
     "Pillow>=10.0.0",
