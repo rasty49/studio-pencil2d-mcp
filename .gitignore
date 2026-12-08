@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.mp4
+*.pclx
+benchmarks/*.png
+!benchmarks/.gitkeep
